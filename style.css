@@ -1,0 +1,121 @@
+/* Sudah lengkap di sini: */
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    margin: 0;
+}
+
+header {
+    background: #005fff;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.btn-header {
+    background: white;
+    color: #005fff;
+    padding: 10px 15px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.container {
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+.card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.card .content {
+    padding: 15px;
+}
+
+button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    background: #005fff;
+    color: white;
+    cursor: pointer;
+}
+
+.form-box input,
+.form-box textarea,
+.form-box select {
+    padding: 10px;
+    width: 100%;
+    margin-bottom: 12px;
+}
+
+/* Kategori label */
+.cat {
+    display: inline-block;
+    background: #005fff;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+    margin: 6px 0;
+}
+
+/* RESPONSIVE */
+@media(max-width:480px){
+    header h1 { font-size: 20px; }
+    .btn-header { padding: 7px 10px; font-size: 14px; }
+}
+
+/* DETAIL BERITA */
+.detail-box {
+    padding: 20px;
+}
+
+.detail-img {
+    width: 100%;
+    max-height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* KOMENTAR */
+.comment-box {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.comment-box input,
+.comment-box textarea {
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    margin-bottom: 10px;
+}
+
+.comment-list {
+    padding: 20px;
+}
+
+.comment-item {
+    background: white;
+    padding: 15px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+}
